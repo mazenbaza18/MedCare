@@ -1,0 +1,419 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Kareem El-Masry",
+      "specialty": "Cardiology",
+      "title": "Senior Consultant Cardiologist",
+      "rating": 4.9,
+      "reviewsCount": 214,
+      "experienceYears": 15,
+      "consultationFee": 500,
+      "location": "Shebin El-Kom Main Branch — Floor 3",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MD, Faculty of Medicine — Menoufia University",
+      "bio": "Specialized in preventive cardiology, hypertension management, and echocardiography. Known for thorough consultations and clear, patient-friendly treatment plans.",
+      "availableDays": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ],
+      "timeSlots": [
+        "09:00 AM",
+        "10:30 AM",
+        "12:00 PM",
+        "02:30 PM",
+        "04:00 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80",
+      "accent": "rose"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Salma Abdelrahman",
+      "specialty": "Dermatology",
+      "title": "Dermatology & Skin Care Specialist",
+      "rating": 4.8,
+      "reviewsCount": 189,
+      "experienceYears": 10,
+      "consultationFee": 400,
+      "location": "Shebin El-Kom Main Branch — Floor 2",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MSc Dermatology — Cairo University",
+      "bio": "Focused on clinical dermatology, acne and eczema therapy, and evidence-based skin care routines tailored to every skin type.",
+      "availableDays": [
+        "Mon",
+        "Wed",
+        "Thu"
+      ],
+      "timeSlots": [
+        "10:00 AM",
+        "11:30 AM",
+        "01:00 PM",
+        "03:00 PM",
+        "05:00 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80",
+      "accent": "teal"
+    },
+    {
+      "id": "3",
+      "name": "Dr. Omar Hassan",
+      "specialty": "Pediatrics",
+      "title": "Consultant Pediatrician",
+      "rating": 4.9,
+      "reviewsCount": 267,
+      "experienceYears": 12,
+      "consultationFee": 350,
+      "location": "Menouf Branch — Floor 1",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MD Pediatrics — Ain Shams University",
+      "bio": "Dedicated to newborn care, childhood immunizations, nutrition guidance, and gentle treatment for infants and school-age children.",
+      "availableDays": [
+        "Sat",
+        "Sun",
+        "Tue",
+        "Wed"
+      ],
+      "timeSlots": [
+        "09:30 AM",
+        "11:00 AM",
+        "12:30 PM",
+        "04:00 PM",
+        "06:00 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80",
+      "accent": "sky"
+    },
+    {
+      "id": "4",
+      "name": "Dr. Nourhan Youssef",
+      "specialty": "Dentistry",
+      "title": "Cosmetic & Restorative Dentist",
+      "rating": 4.7,
+      "reviewsCount": 143,
+      "experienceYears": 8,
+      "consultationFee": 300,
+      "location": "Shebin El-Kom Main Branch — Floor 1",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "BDS, MSc Restorative Dentistry — Tanta University",
+      "bio": "Provides pain-free restorative dental care, root canal therapy, smile makeovers, and routine preventive checkups for adults and teens.",
+      "availableDays": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ],
+      "timeSlots": [
+        "11:00 AM",
+        "12:30 PM",
+        "02:00 PM",
+        "03:30 PM",
+        "05:30 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80",
+      "accent": "emerald"
+    },
+    {
+      "id": "5",
+      "name": "Dr. Tarek Mahmoud",
+      "specialty": "Orthopedics",
+      "title": "Orthopedic & Sports Injury Surgeon",
+      "rating": 4.8,
+      "reviewsCount": 176,
+      "experienceYears": 14,
+      "consultationFee": 450,
+      "location": "Sadat City Branch — Floor 2",
+      "languages": [
+        "Arabic",
+        "English",
+        "German"
+      ],
+      "education": "PhD Orthopedics — Alexandria University",
+      "bio": "Expert in joint pain relief, knee and shoulder arthroscopy, fracture care, and sports rehabilitation programs.",
+      "availableDays": [
+        "Sun",
+        "Mon",
+        "Thu"
+      ],
+      "timeSlots": [
+        "10:00 AM",
+        "11:30 AM",
+        "01:30 PM",
+        "03:30 PM",
+        "05:00 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80",
+      "accent": "amber"
+    },
+    {
+      "id": "6",
+      "name": "Dr. Hana Mostafa",
+      "specialty": "Neurology",
+      "title": "Consultant Neurologist",
+      "rating": 4.9,
+      "reviewsCount": 158,
+      "experienceYears": 11,
+      "consultationFee": 520,
+      "location": "Shebin El-Kom Main Branch — Floor 4",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MD Neurology — Cairo University",
+      "bio": "Treats migraines, neuropathy, sleep disorders, and dizziness with comprehensive diagnostic evaluation and personalized long-term follow-up.",
+      "availableDays": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ],
+      "timeSlots": [
+        "09:00 AM",
+        "10:30 AM",
+        "01:00 PM",
+        "02:30 PM",
+        "04:30 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&w=600&q=80",
+      "accent": "indigo"
+    },
+    {
+      "id": "7",
+      "name": "Dr. Yasser Fathy",
+      "specialty": "Cardiology",
+      "title": "Interventional Cardiology Specialist",
+      "rating": 4.7,
+      "reviewsCount": 132,
+      "experienceYears": 9,
+      "consultationFee": 480,
+      "location": "Menouf Branch — Floor 3",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MSc Cardiology — Menoufia University",
+      "bio": "Focuses on early detection of coronary artery disease, ECG interpretation, cholesterol control, and heart-healthy lifestyle coaching.",
+      "availableDays": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ],
+      "timeSlots": [
+        "10:00 AM",
+        "11:30 AM",
+        "01:00 PM",
+        "04:00 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=600&q=80",
+      "accent": "rose"
+    },
+    {
+      "id": "8",
+      "name": "Dr. Mariam Adel",
+      "specialty": "Pediatrics",
+      "title": "Pediatric Nutrition & Care Specialist",
+      "rating": 4.8,
+      "reviewsCount": 164,
+      "experienceYears": 7,
+      "consultationFee": 320,
+      "location": "Shebin El-Kom Main Branch — Floor 1",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MSc Pediatrics — Benha University",
+      "bio": "Passionate about healthy child growth, asthma management, allergy testing, and reassuring parents through every developmental stage.",
+      "availableDays": [
+        "Sun",
+        "Mon",
+        "Thu"
+      ],
+      "timeSlots": [
+        "09:00 AM",
+        "10:30 AM",
+        "12:00 PM",
+        "03:00 PM",
+        "04:30 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1591604021695-0c69b7c05981?auto=format&fit=crop&w=600&q=80",
+      "accent": "sky"
+    },
+    {
+      "id": "9",
+      "name": "Dr. Ahmed El-Shazly",
+      "specialty": "Dentistry",
+      "title": "Orthodontics & Implant Specialist",
+      "rating": 4.9,
+      "reviewsCount": 201,
+      "experienceYears": 13,
+      "consultationFee": 380,
+      "location": "Sadat City Branch — Floor 1",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "PhD Orthodontics — Cairo University",
+      "bio": "Experienced in clear aligners, fixed braces, and dental implants using modern digital imaging for accurate, comfortable outcomes.",
+      "availableDays": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ],
+      "timeSlots": [
+        "12:00 PM",
+        "01:30 PM",
+        "03:00 PM",
+        "04:30 PM",
+        "06:00 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?auto=format&fit=crop&w=600&q=80",
+      "accent": "emerald"
+    },
+    {
+      "id": "10",
+      "name": "Dr. Rana Ibrahim",
+      "specialty": "Dermatology",
+      "title": "Consultant Dermatologist",
+      "rating": 4.6,
+      "reviewsCount": 119,
+      "experienceYears": 11,
+      "consultationFee": 420,
+      "location": "Menouf Branch — Floor 2",
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "education": "MD Dermatology — Mansoura University",
+      "bio": "Provides diagnosis and treatment for hair loss, pigmentation issues, allergic rashes, and chronic dermatological conditions.",
+      "availableDays": [
+        "Sat",
+        "Tue",
+        "Wed"
+      ],
+      "timeSlots": [
+        "09:30 AM",
+        "11:00 AM",
+        "01:00 PM",
+        "03:30 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=600&q=80",
+      "accent": "teal"
+    },
+    {
+      "id": "11",
+      "name": "Dr. Mostafa Kamel",
+      "specialty": "Orthopedics",
+      "title": "Spine & Joint Care Specialist",
+      "rating": 4.7,
+      "reviewsCount": 148,
+      "experienceYears": 10,
+      "consultationFee": 430,
+      "location": "Shebin El-Kom Main Branch — Floor 2",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MSc Orthopedics — Menoufia University",
+      "bio": "Helps patients recover from back pain, disc herniation, posture-related strain, and chronic arthritis through non-surgical and surgical care.",
+      "availableDays": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ],
+      "timeSlots": [
+        "10:30 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "04:00 PM",
+        "05:30 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1612531386530-97286d97c2d2?auto=format&fit=crop&w=600&q=80",
+      "accent": "amber"
+    },
+    {
+      "id": "12",
+      "name": "Dr. Dina Samy",
+      "specialty": "Neurology",
+      "title": "Neurology & Headache Specialist",
+      "rating": 4.8,
+      "reviewsCount": 127,
+      "experienceYears": 8,
+      "consultationFee": 460,
+      "location": "Sadat City Branch — Floor 3",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "education": "MSc Neuropsychiatry — Ain Shams University",
+      "bio": "Specializes in chronic headache management, nerve conduction evaluations, memory health, and stress-related neurological symptoms.",
+      "availableDays": [
+        "Mon",
+        "Wed",
+        "Thu"
+      ],
+      "timeSlots": [
+        "09:30 AM",
+        "11:00 AM",
+        "01:30 PM",
+        "03:00 PM",
+        "04:30 PM"
+      ],
+      "image": "https://images.unsplash.com/photo-1643297654416-05795d62e39c?auto=format&fit=crop&w=600&q=80",
+      "accent": "indigo"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "101",
+      "doctorId": "1",
+      "patientName": "Mohamed Ali",
+      "email": "mohamed.ali@example.com",
+      "phone": "01012345678",
+      "date": "2026-12-22",
+      "time": "10:30 AM",
+      "visitType": "In-Clinic",
+      "status": "Upcoming",
+      "notes": "Routine blood pressure checkup and ECG review.",
+      "createdAt": "2026-12-16T10:15:00.000Z"
+    },
+    {
+      "id": "102",
+      "doctorId": "2",
+      "patientName": "Mohamed Ali",
+      "email": "mohamed.ali@example.com",
+      "phone": "01012345678",
+      "date": "2026-12-24",
+      "time": "01:00 PM",
+      "visitType": "Follow-Up",
+      "status": "Rescheduled",
+      "notes": "Follow-up on prescribed skincare routine.",
+      "createdAt": "2026-12-14T14:30:00.000Z"
+    },
+    {
+      "id": "103",
+      "doctorId": "4",
+      "patientName": "Mohamed Ali",
+      "email": "mohamed.ali@example.com",
+      "phone": "01012345678",
+      "date": "2026-12-10",
+      "time": "02:00 PM",
+      "visitType": "In-Clinic",
+      "status": "Completed",
+      "notes": "Annual dental cleaning and checkup.",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
